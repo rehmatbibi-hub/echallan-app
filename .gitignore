@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Live data and the session key stay out of git. Run `python seed.py` to create them.
+data/*.json
+data/.secret_key
+data/.*.tmp
